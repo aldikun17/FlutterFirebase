@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1049270147118",
+    "project_id": "comeng-fbase",
+    "storage_bucket": "comeng-fbase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049270147118:android:6fffad32771936404d27bf",
+        "android_client_info": {
+          "package_name": "com.example.sample_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnUX9ESZdWCYBdLn-WRe4a5j2g2IsND48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
